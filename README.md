@@ -2,7 +2,7 @@
 
 The goal of the project is to develop a system for predicting the position of the International Space Station (ISS) in geographical coordinate space. To achieve this goal, a set of tools and scripts has been prepared to collect data, train the model and visualize the actual and predicted position of the ISS.
 
-> Project by [Bandi Revanth](https://github.com/bandirevanth). Ideated by & special thanks to [ML Abhinav](https://github.com/astroabhi30)
+> Project by [Bandi Revanth](https://github.com/bandirevanth). Ideated by & special thanks to [ML Abhinav](https://github.com/astro-abhi)
 
 ## Installation
 
